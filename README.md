@@ -26,12 +26,16 @@ Data & Infra
 # Featured Projects
 TaskManagerAI - Microservices architecture with AI integration: service discovery (Eureka), API gateway with circuit breaker (Resilience4j), automatic text summarization via Spring AI/Groq.
 `Java 21` `Spring Boot 3` `Spring Cloud` `PostgreSQL` `Docker Compose`
+
 BookingService - Race-condition-safe room booking: Redis distributed lock + DB constraint against double-booking, verified with a dedicated concurrency test.
 `FastAPI` `PostgreSQL` `Redis`
+
 TasksFlow - Kanban board with clean architecture separation, drag & drop, optimistic UI updates, cookie-based JWT auth.
 `NestJS` `Prisma` `React` `Redux Toolkit`
+
 FinanceAnalyzer - Finance tracker with fault-tolerant CSV batch import, auto-categorization, per-user access control.
 `Spring Boot 3` `PostgreSQL` `React/TS`
+
 WeatherApp - Weather app with persistent history, custom component library, automated unit tests.
 `React` `TypeScript` `Vitest`
 

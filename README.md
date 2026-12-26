@@ -1,6 +1,6 @@
 # Hello, I'm Yana Heuer Fullstack Developer
-Career changer with 9 years of B2B sales & procurement experience, now building fullstack applications. AZAV certified fullstack training 960 UE completed in 2026 - five independent fullstack / microservices projects built beyond the course curriculum.
-Open to Fullstack Developer roles · Remote oriented · Based in Bielefeld, Germany
+From UI to Database | Web apps, APIs and AI features, end to end.
+100% Remote | Based in Germany
 
 # Tech Stack
 Backend
